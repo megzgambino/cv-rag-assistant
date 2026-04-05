@@ -1,4 +1,4 @@
-# 🤖 Andhika CV Assistant
+# 🤖 CV RAG Assistant
 
 AI-powered chatbot that answers questions about my professional experience using Retrieval-Augmented Generation (RAG).
 
