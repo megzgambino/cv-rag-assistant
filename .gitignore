@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+cv.txt
+cv_index/
